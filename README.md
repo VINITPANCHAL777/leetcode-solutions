@@ -21,6 +21,7 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0032-longest-valid-parentheses](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0038-count-and-say) |
+| [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2409-count-days-spent-together](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2409-count-days-spent-together) |
@@ -31,6 +32,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0032-longest-valid-parentheses](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [1301-number-of-paths-with-max-score](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [3620-network-recovery-pathways](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3620-network-recovery-pathways) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
@@ -97,6 +99,7 @@
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0025-reverse-nodes-in-k-group) |
+| [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 ## Array
 |  |
 | ------- |
@@ -157,6 +160,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
