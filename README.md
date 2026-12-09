@@ -27,6 +27,7 @@
 | [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [1202-smallest-string-with-swaps](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -76,6 +77,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -126,6 +128,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -135,6 +138,7 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
