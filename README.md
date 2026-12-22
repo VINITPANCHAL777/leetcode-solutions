@@ -30,6 +30,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2409-count-days-spent-together) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
@@ -83,6 +84,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -185,6 +187,7 @@
 | ------- |
 | [0044-wildcard-matching](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
 |  |
@@ -192,6 +195,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1288-remove-covered-intervals](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1288-remove-covered-intervals) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
 |  |
 | ------- |
@@ -313,4 +317,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
