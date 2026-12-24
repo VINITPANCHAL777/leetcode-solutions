@@ -65,6 +65,7 @@
 | [0012-integer-to-roman](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0319-bulb-switcher](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1201-ugly-number-iii](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -324,4 +325,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
