@@ -247,6 +247,7 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
