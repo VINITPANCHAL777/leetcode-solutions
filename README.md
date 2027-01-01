@@ -188,6 +188,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0278-first-bad-version](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3620-network-recovery-pathways](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3620-network-recovery-pathways) |
 ## Greedy
@@ -341,4 +342,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/VINITPANCHAL777/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
